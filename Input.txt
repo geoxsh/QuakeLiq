@@ -1,0 +1,57 @@
+# QuakeLiq input
+
+============================define paths to files============================
+
+# (ReferenceGridFile)
+data/reference_grid/dtm_slope_merit.dem_m_250m_s0..0cm_2018_v1.0.tif
+
+# (LPIDirectory)
+data/lpi
+
+# (GroundwaterTableDepthDirectory)
+data/groundwater_table_depth
+
+# (GlobalLC100File)
+data/landcover/PROBAV_LC100_global_v3.0.1_2019-nrt_Discrete-Classification-map_EPSG-4326.tif
+
+# (SeasonalityDirectory)
+data/seasonality
+
+# (ModelFile)
+model/quakeliq_hbm_20260707.rds
+
+# (ResultsDirectory)
+results
+
+
+============================prediction settings============================
+
+# (DomainMode) # threshold or rectangle
+threshold
+
+# (PGAThreshold) # unit:g
+0.1
+
+# (N_DRAWS)
+200
+
+# (BatchSize)
+60000
+
+# (Seed)
+42
+
+# (Dist2WaterSearchDistance) # unit:km
+100.0
+
+# (PermanentWaterMinMonths) # unit:months
+10
+
+
+============================R settings============================
+
+# (RscriptExe) # use an absolute path if Rscript is not on PATH
+Rscript
+
+# (RLibrary)
+.r-library

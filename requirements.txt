@@ -1,0 +1,12 @@
+numpy>=1.22,<2
+pandas>=2.0,<3
+pyarrow>=17,<18
+rasterio>=1.3,<2
+geopandas>=0.13,<1
+shapely>=2.0,<3
+pyproj>=3.5,<4
+scipy>=1.10,<2
+requests>=2.31,<3
+matplotlib>=3.7,<4
+jupyterlab>=3.6,<4
+pytest>=7,<8
